@@ -14,8 +14,7 @@ func TestConstantVar(t *testing.T) {
 
 	tests := map[string]string{
 		"constant://?val=hello+world": "hello world",
-		"/foo/bar/baz":                "/foo/bar/baz",
-		"test":                        "test",
+		"fixtures/helloworld.txt":     "hello world\n",
 	}
 
 	for uri, expected := range tests {
